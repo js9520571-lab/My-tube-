@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My YouTube Clone</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+    <!-- Header -->
+    <nav class="bg-white p-4 shadow-md flex justify-between items-center sticky top-0 z-50">
+        <div class="text-red-600 font-bold text-2xl">MyTube</div>
+        <input type="text" placeholder="Search..." class="border p-2 rounded-full w-1/3 outline-none focus:border-blue-500">
+        <div class="flex space-x-4">
+            <button class="bg-blue-600 text-white px-4 py-2 rounded">Sign In</button>
+        </div>
+    </nav>
+
+    <div class="container mx-auto mt-6 flex flex-col lg:flex-row gap-6 p-4">
+        <!-- Main Video Player -->
+        <div class="lg:w-2/3">
+            <div class="bg-black rounded-xl overflow-hidden aspect-video">
+                <video controls class="w-full h-full">
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <h1 class="text-xl font-bold mt-4">Big Buck Bunny - Sample Video</h1>
+            <div class="flex justify-between items-center mt-2 border-b pb-4">
+                <span class="text-gray-600">1.2M views • 2 hours ago</span>
+                <div class="flex space-x-4">
+                    <button class="hover:bg-gray-200 p-2 rounded">👍 10k</button>
+                    <button class="hover:bg-gray-200 p-2 rounded">👎 Dislike</button>
+                    <button class="bg-black text-white px-6 py-2 rounded-full font-medium">Subscribe</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sidebar / Recommendations -->
+        <div class="lg:w-1/3 flex flex-col gap-4">
+            <h2 class="font-bold">Up Next</h2>
+            <div class="flex gap-2 cursor-pointer hover:bg-gray-200 p-2 rounded">
+                <div class="w-40 h-24 bg-gray-300 rounded flex-shrink-0"></div>
+                <div>
+                    <h3 class="font-semibold text-sm">How to code like a Pro</h3>
+                    <p class="text-xs text-gray-500">Code Master • 500k views</p>
+                </div>
+            </div>
+            <!-- Duplicate this for more items -->
+        </div>
+    </div>
+</body>
+</html>
